@@ -1,5 +1,5 @@
 # Simulasi dan Optimasi Subsistem Cache Memory (Python)
-
+hvgtycytgv
 **Project Akhir Mata Kuliah Organisasi dan Arsitektur Komputer**  
 Program Studi Informatika — Fakultas Teknik — Universitas Bengkulu  
 
