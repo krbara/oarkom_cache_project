@@ -76,6 +76,6 @@ python3 src/generate_diagrams.py
 ## 5. Tim Pengembang & Kontributor
 | Nama Lengkap | NPM | Peran Utama | Kontribusi |
 |---|---|---|---|
-| [Nama Anggota 1] | [NPM Anggota 1] | Architecture Designer | Spesifikasi *workload*, diagram blok arsitektur, alternatif desain, & *baseline* |
-| [Nama Anggota 2] | [NPM Anggota 2] | Simulation Engineer | Implementasi model usulan v1 & revisi v2 (`cache_sim.py`), generator *workload*, & uji fungsional |
+| **Fainaya Fadillah** | **G1A025064** | Architecture Designer | Spesifikasi *workload*, diagram blok arsitektur, alternatif desain, & *baseline* |
+| **Alysa Kirana Desmaha Rani** | **G1A025066** | Simulation Engineer | Implementasi model usulan v1 & revisi v2 (`cache_sim.py`), generator *workload*, & uji fungsional |
 | **Thoriq Sulthan Hafizh Satria** | **G1A025076** | **Performance Analyst** | Eksperimen 3 *workload*, metrik & 3 grafik perbandingan, koordinasi *peer review*, & penyuntingan laporan |
