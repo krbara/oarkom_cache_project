@@ -73,5 +73,9 @@ python3 src/generate_diagrams.py
 
 **Temuan Utama:** Revisi v2 (*Adaptive Prefetcher*) hanya menambah **14 bit** metadata kontrol dibanding v1 (total 570 bit vs 556 bit), namun memangkas beban trafik memori utama pada workload Acak sebesar **48,4%** (dari 1.009 blok turun menjadi 521 blok) dengan tetap mempertahankan Hit Rate **99,70%** pada workload Sekuensial dan **96,80%** pada workload Strided/Thrashing.
 
-## 5. Dokumentasi Penggunaan AI & Lisensi
-- **Penggunaan AI Generatif:** Gemini dimanfaatkan sebagai alat bantu penyusunan kerangka awal kode simulasi, skrip pengujian, pembuatan visualisasi grafik/diagram, dan penyuntingan dokumentasi. Seluruh logika pemetaan cache, 6 skenario uji fungsional, dan angka eksperimen telah dieksekusi serta diverifikasi langsung pada lingkungan Python lokal tanpa rekayasa data.
+## 5. Tim Pengembang & Kontributor
+| Nama Lengkap | NPM | Peran Utama | Kontribusi |
+|---|---|---|---|
+| [Nama Anggota 1] | [NPM Anggota 1] | Architecture Designer | Spesifikasi *workload*, diagram blok arsitektur, alternatif desain, & *baseline* |
+| [Nama Anggota 2] | [NPM Anggota 2] | Simulation Engineer | Implementasi model usulan v1 & revisi v2 (`cache_sim.py`), generator *workload*, & uji fungsional |
+| **Thoriq Sulthan Hafizh Satria** | **G1A025076** | **Performance Analyst** | Eksperimen 3 *workload*, metrik & 3 grafik perbandingan, koordinasi *peer review*, & penyuntingan laporan |
