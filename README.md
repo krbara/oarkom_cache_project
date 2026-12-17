@@ -75,4 +75,3 @@ python3 src/generate_diagrams.py
 
 ## 5. Dokumentasi Penggunaan AI & Lisensi
 - **Penggunaan AI Generatif:** Gemini dimanfaatkan sebagai alat bantu penyusunan kerangka awal kode simulasi, skrip pengujian, pembuatan visualisasi grafik/diagram, dan penyuntingan dokumentasi. Seluruh logika pemetaan cache, 6 skenario uji fungsional, dan angka eksperimen telah dieksekusi serta diverifikasi langsung pada lingkungan Python lokal tanpa rekayasa data.
-- **Lisensi:** MIT License (bebas digunakan untuk keperluan akademik dan pembelajaran).
