@@ -1,0 +1,11 @@
+{
+  "cache_size_bytes": 1024,
+  "block_size_bytes": 16,
+  "address_bits": 16,
+  "hit_latency_direct_mapped_cycles": 1.0,
+  "hit_latency_2way_cycles": 1.1,
+  "miss_penalty_cycles": 20.0,
+  "prefetch_confidence_threshold": 2,
+  "workload_length": 1000,
+  "random_seed": 42
+}
