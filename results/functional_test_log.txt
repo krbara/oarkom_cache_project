@@ -1,0 +1,17 @@
+test_01_cold_miss_on_empty_cache (__main__.TestCacheFunctionalScenarios.test_01_cold_miss_on_empty_cache)
+Skenario 1: Cold miss pada akses pertama saat cache masih kosong. ... ok
+test_02_cache_hit_same_block (__main__.TestCacheFunctionalScenarios.test_02_cache_hit_same_block)
+Skenario 2: Cache hit saat mengakses ulang alamat dalam blok 16-byte yang sama. ... ok
+test_03_conflict_miss_and_lru_eviction (__main__.TestCacheFunctionalScenarios.test_03_conflict_miss_and_lru_eviction)
+Skenario 3: Conflict miss di Direct-Mapped vs penyimpanan 2 blok + eviction LRU di 2-Way. ... ok
+test_04_boundary_addresses_and_out_of_range (__main__.TestCacheFunctionalScenarios.test_04_boundary_addresses_and_out_of_range)
+Skenario 4 (Kasus Batas): Alamat minimum 0x0000, maksimum 0xFFFF, dan error di luar batas. ... ok
+test_05_prefetcher_trigger_always_on_vs_adaptive (__main__.TestCacheFunctionalScenarios.test_05_prefetcher_trigger_always_on_vs_adaptive)
+Skenario 5: Perbedaan pemicu prefetcher Always-On (v1) vs Adaptive (v2). ... ok
+test_06_cache_reset_controlled_initial_state (__main__.TestCacheFunctionalScenarios.test_06_cache_reset_controlled_initial_state)
+Skenario 6: Reset/flush cache menjamin kondisi awal terkontrol sebelum eksperimen baru. ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
