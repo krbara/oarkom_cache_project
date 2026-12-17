@@ -1,0 +1,161 @@
+{
+  "config": {
+    "cache_size_bytes": 1024,
+    "block_size_bytes": 16,
+    "address_bits": 16,
+    "hit_latency_direct_mapped_cycles": 1.0,
+    "hit_latency_2way_cycles": 1.1,
+    "miss_penalty_cycles": 20.0,
+    "prefetch_confidence_threshold": 2,
+    "workload_length": 1000,
+    "random_seed": 42
+  },
+  "hardware_costs": {
+    "Baseline (Direct-Mapped)": {
+      "comparators": 1,
+      "tag_bits_per_line": 6,
+      "total_metadata_bits": 448,
+      "prefetcher_control_bits": 0
+    },
+    "Usulan v1 (2-Way + Always-On Prefetch)": {
+      "comparators": 2,
+      "tag_bits_per_line": 7,
+      "total_metadata_bits": 556,
+      "prefetcher_control_bits": 12
+    },
+    "Revisi v2 (2-Way + Adaptive Prefetch)": {
+      "comparators": 2,
+      "tag_bits_per_line": 7,
+      "total_metadata_bits": 570,
+      "prefetcher_control_bits": 26
+    }
+  },
+  "experiments": [
+    {
+      "workload": "Sekuensial",
+      "design_name": "Baseline (Direct-Mapped)",
+      "total_accesses": 1000,
+      "hits": 750,
+      "misses": 250,
+      "hit_rate_pct": 75.0,
+      "miss_rate_pct": 25.0,
+      "amat_cycles": 6.0,
+      "prefetches_issued": 0,
+      "useful_prefetches": 0,
+      "total_memory_fetches": 250,
+      "evictions": 186
+    },
+    {
+      "workload": "Sekuensial",
+      "design_name": "Usulan v1 (2-Way + Always-On Prefetch)",
+      "total_accesses": 1000,
+      "hits": 999,
+      "misses": 1,
+      "hit_rate_pct": 99.9,
+      "miss_rate_pct": 0.1,
+      "amat_cycles": 1.12,
+      "prefetches_issued": 250,
+      "useful_prefetches": 249,
+      "total_memory_fetches": 251,
+      "evictions": 187
+    },
+    {
+      "workload": "Sekuensial",
+      "design_name": "Revisi v2 (2-Way + Adaptive Prefetch)",
+      "total_accesses": 1000,
+      "hits": 997,
+      "misses": 3,
+      "hit_rate_pct": 99.7,
+      "miss_rate_pct": 0.3,
+      "amat_cycles": 1.16,
+      "prefetches_issued": 248,
+      "useful_prefetches": 247,
+      "total_memory_fetches": 251,
+      "evictions": 187
+    },
+    {
+      "workload": "Acak (Random)",
+      "design_name": "Baseline (Direct-Mapped)",
+      "total_accesses": 1000,
+      "hits": 460,
+      "misses": 540,
+      "hit_rate_pct": 46.0,
+      "miss_rate_pct": 54.0,
+      "amat_cycles": 11.8,
+      "prefetches_issued": 0,
+      "useful_prefetches": 0,
+      "total_memory_fetches": 540,
+      "evictions": 477
+    },
+    {
+      "workload": "Acak (Random)",
+      "design_name": "Usulan v1 (2-Way + Always-On Prefetch)",
+      "total_accesses": 1000,
+      "hits": 498,
+      "misses": 502,
+      "hit_rate_pct": 49.8,
+      "miss_rate_pct": 50.2,
+      "amat_cycles": 11.14,
+      "prefetches_issued": 507,
+      "useful_prefetches": 74,
+      "total_memory_fetches": 1009,
+      "evictions": 945
+    },
+    {
+      "workload": "Acak (Random)",
+      "design_name": "Revisi v2 (2-Way + Adaptive Prefetch)",
+      "total_accesses": 1000,
+      "hits": 479,
+      "misses": 521,
+      "hit_rate_pct": 47.9,
+      "miss_rate_pct": 52.1,
+      "amat_cycles": 11.52,
+      "prefetches_issued": 0,
+      "useful_prefetches": 0,
+      "total_memory_fetches": 521,
+      "evictions": 457
+    },
+    {
+      "workload": "Strided / Thrashing",
+      "design_name": "Baseline (Direct-Mapped)",
+      "total_accesses": 1000,
+      "hits": 0,
+      "misses": 1000,
+      "hit_rate_pct": 0.0,
+      "miss_rate_pct": 100.0,
+      "amat_cycles": 21.0,
+      "prefetches_issued": 0,
+      "useful_prefetches": 0,
+      "total_memory_fetches": 1000,
+      "evictions": 984
+    },
+    {
+      "workload": "Strided / Thrashing",
+      "design_name": "Usulan v1 (2-Way + Always-On Prefetch)",
+      "total_accesses": 1000,
+      "hits": 998,
+      "misses": 2,
+      "hit_rate_pct": 99.8,
+      "miss_rate_pct": 0.2,
+      "amat_cycles": 1.14,
+      "prefetches_issued": 32,
+      "useful_prefetches": 30,
+      "total_memory_fetches": 34,
+      "evictions": 0
+    },
+    {
+      "workload": "Strided / Thrashing",
+      "design_name": "Revisi v2 (2-Way + Adaptive Prefetch)",
+      "total_accesses": 1000,
+      "hits": 968,
+      "misses": 32,
+      "hit_rate_pct": 96.8,
+      "miss_rate_pct": 3.2,
+      "amat_cycles": 1.74,
+      "prefetches_issued": 0,
+      "useful_prefetches": 0,
+      "total_memory_fetches": 32,
+      "evictions": 0
+    }
+  ]
+}

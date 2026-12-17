@@ -1,0 +1,10 @@
+workload,design_name,total_accesses,hits,misses,hit_rate_pct,miss_rate_pct,amat_cycles,prefetches_issued,useful_prefetches,total_memory_fetches,evictions
+Sekuensial,Baseline (Direct-Mapped),1000,750,250,75.0,25.0,6.0,0,0,250,186
+Sekuensial,Usulan v1 (2-Way + Always-On Prefetch),1000,999,1,99.9,0.1,1.12,250,249,251,187
+Sekuensial,Revisi v2 (2-Way + Adaptive Prefetch),1000,997,3,99.7,0.3,1.16,248,247,251,187
+Acak (Random),Baseline (Direct-Mapped),1000,460,540,46.0,54.0,11.8,0,0,540,477
+Acak (Random),Usulan v1 (2-Way + Always-On Prefetch),1000,498,502,49.8,50.2,11.14,507,74,1009,945
+Acak (Random),Revisi v2 (2-Way + Adaptive Prefetch),1000,479,521,47.9,52.1,11.52,0,0,521,457
+Strided / Thrashing,Baseline (Direct-Mapped),1000,0,1000,0.0,100.0,21.0,0,0,1000,984
+Strided / Thrashing,Usulan v1 (2-Way + Always-On Prefetch),1000,998,2,99.8,0.2,1.14,32,30,34,0
+Strided / Thrashing,Revisi v2 (2-Way + Adaptive Prefetch),1000,968,32,96.8,3.2,1.74,0,0,32,0
