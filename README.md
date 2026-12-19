@@ -1,7 +1,7 @@
 # Simulasi dan Optimasi Subsistem Cache Memory (Python)
 
 **Project Akhir Mata Kuliah Organisasi dan Arsitektur Komputer**  
-Program Studi Informatika — Fakultas Teknik — Universitas Bengkulu  
+Program Studi Informatika — Fakultas Teknik — Universitas Bengkulu — Organisasi Dan Arsitektur Komputer
 
 ## 1. Ringkasan Proyek
 Proyek ini merancang, mensimulasikan, menguji, dan merevisi subsistem **Cache Memory (1 KB, blok 16 byte)** menggunakan Python standar untuk mengevaluasi *trade-off* antara kinerja (*Hit Rate*, AMAT), beban trafik memori (*memory fetches*), dan biaya relatif perangkat keras pada tiga beban kerja (*workload*) terkontrol.
